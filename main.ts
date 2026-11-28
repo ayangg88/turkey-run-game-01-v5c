@@ -1,3 +1,7 @@
+// The Great Turkey Heist — dossier build, v5c.
+// A five-room puzzle-platformer: a turkey slips out of the barn, sneaks
+// past the farmer, the dog and the carving knives, and cracks each room's
+// little puzzle on the way to the open gate. Built by hand, room by room.
 // A working turkey-run-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
@@ -17,6 +21,8 @@ import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
+
+console.log('[turkey-run] The Great Turkey Heist v5c — five rooms, one getaway.');
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
