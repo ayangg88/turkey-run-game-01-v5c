@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Great Turkey Heist — a puzzle-platformer turkey escape</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #241a10; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { width: min(960px, 100vw); }
+  canvas {
+    display: block; width: 100%; height: auto; image-rendering: auto;
+    background: #f7ead1; cursor: pointer;
+  }
+  #note {
+    color: #c9b18a; font: 12px sans-serif; text-align: center;
+    padding: 8px 4px 0; margin: 0;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="540"></canvas>
+  <p id="note">The Great Turkey Heist — WASD/arrows to move, Shift to sprint, E to interact, P to pause. Escape the farm before Thanksgiving dinner.</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
